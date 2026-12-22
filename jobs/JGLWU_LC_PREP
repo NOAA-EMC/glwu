@@ -40,7 +40,6 @@ export USHglwu=${USHglwu:-${HOMEglwu}/ush}
 
 # Location of NDFD input files
 export DCOMIN=${DCOMIN:-${DCOMROOT}} # serves ice and ndfd data
-export dcominice=${DCOMIN:-${DCOMROOT}}
 # Location of HRRR and GFS input files
 export COMINhrrr=${COMINhrrr:-$(compath.py -v hrrr/$hrrr_ver)}
 export COMINgfs=${COMINgfs:-$(compath.py -v gfs/$gfs_ver)}
@@ -49,7 +48,6 @@ export COMIN=${COMIN:-$(compath.py -v ${NET}/${model_ver}/${RUN}.${PDY})}
 export COMINwave=${COMINwave:-$(compath.py -v ${NET}/${model_ver})}
 export COMOUT=${COMOUT:-$(compath.py -v -o ${NET}/${model_ver}/${RUN}.${PDY})}
 export COMOUTwave=${COMOUTwave:-$(compath.py -v -o ${NET}/${model_ver})}
-export COMINOUT=${COMINOUT:-$(compath.py -v -o ${NET}/${model_ver}/${RUN}.${PDY})}
 
 if [ "$SENDCOM" = YES ]; then
   mkdir -p $COMOUT
